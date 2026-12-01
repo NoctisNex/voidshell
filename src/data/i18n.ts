@@ -77,6 +77,18 @@ const translations = {
         "level": "B2, Cambridge First"
       }
     ],
+    "gradesLabel": "EFZ final grades",
+    "grades": [
+      {
+        "name": "Overall grade",
+        "value": "5.0"
+      },
+      {
+        "name": "IT competencies",
+        "value": "5.5"
+      }
+    ],
+    "gradesScale": "Swiss scale of 1 to 6, where 6 is the highest.",
     "cvOnRequest": "My CV is available on request.",
     "cvRequestLink": "Ask for it by email",
     "cvRequestSubject": "CV request",
@@ -273,6 +285,18 @@ const translations = {
         "level": "B2, Cambridge First"
       }
     ],
+    "gradesLabel": "Abschlussnoten EFZ",
+    "grades": [
+      {
+        "name": "Gesamtnote",
+        "value": "5.0"
+      },
+      {
+        "name": "Informatikkompetenzen",
+        "value": "5.5"
+      }
+    ],
+    "gradesScale": "Notenskala 1 bis 6, wobei 6 die Bestnote ist.",
     "cvOnRequest": "Meinen Lebenslauf schicke ich dir gerne auf Anfrage.",
     "cvRequestLink": "Per E-Mail anfragen",
     "cvRequestSubject": "Anfrage Lebenslauf",
