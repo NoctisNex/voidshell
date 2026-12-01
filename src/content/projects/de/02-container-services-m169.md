@@ -8,7 +8,7 @@ year: "2026"
 status: "Kurs abgeschlossen"
 technologies: ["Docker", "Compose", "Swarm", "Prometheus", "Grafana", "Trivy"]
 repository: "https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/tree/main/M169?ref_type=heads"
-outcomes: ["Einen Swarm-Cluster mit fünf Nodes betrieben und die Task Recovery nach dem Entfernen von Containern und dem Ausfall eines Workers erfolgreich getestet.", "Monitoring-Alerts mit einem Load Test ausgelöst und die Benachrichtigungen für die Zustände Firing und Resolved dokumentiert."]
+outcomes: ["Einen Swarm-Cluster mit fünf Nodes betrieben und die Task Recovery nach dem Entfernen von Containern und dem Ausfall eines Workers erfolgreich getestet.", "Monitoring-Alerts mit einem Lasttest ausgelöst und die Benachrichtigungen für die Zustände Firing und Resolved dokumentiert."]
 order: 2
 ---
 
@@ -22,7 +22,7 @@ Für eine Node.js/Express-Anwendung aus dem Kurs habe ich den Port und das Layou
 
 Bei einem weiteren Kursbeispiel mit Flask und Redis habe ich das Docker-Compose-Manifest angepasst: den Published Port, das Named Volume und das gemeinsame Netzwerk. Anschliessend habe ich die laufenden Container überprüft und die Anwendung getestet. Beide Übungen bauten auf vorgegebenen Kursbeispielen auf. [Image- und Compose-Labs (KN04)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M169/KN04/README.md).
 
-Über einen SSH-Tunnel habe ich auf einen MariaDB-Container zugegriffen, ohne den Datenbankport in der EC2 Security Group zu öffnen. In einem selbst angelegten Docker-Netzwerk habe ich ausserdem die Name Resolution und die Kommunikation zwischen Containern getestet. [Container- und Networking-Labs (KN03)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M169/KN03/README.md).
+Über einen SSH-Tunnel habe ich auf einen MariaDB-Container zugegriffen, ohne den Datenbankport in der EC2 Security Group zu öffnen. In einem selbst angelegten Docker-Netzwerk habe ich ausserdem die Namensauflösung und die Kommunikation zwischen Containern getestet. [Container- und Networking-Labs (KN03)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M169/KN03/README.md).
 
 ## Orchestration und Recovery
 
@@ -32,6 +32,6 @@ Bei einem Service habe ich die Anzahl der Replicas von fünf auf zehn erhöht un
 
 ## Monitoring und Troubleshooting
 
-Ich habe Prometheus, Grafana, Alertmanager, cAdvisor und Node Exporter konfiguriert, Dashboards importiert und Alerts für CPU Load und Container Count eingerichtet. Mit einem Stress Test habe ich die Alerts ausgelöst und die E-Mail-Benachrichtigungen für die Zustände Firing und Resolved dokumentiert. Danach habe ich einen vorgegebenen Monitoring-Stack mit Compose gestartet, um das manuelle Setup mit einer deklarativen Konfiguration zu vergleichen.
+Ich habe Prometheus, Grafana, Alertmanager, cAdvisor und Node Exporter konfiguriert, Dashboards importiert und Alerts für CPU Load und Container Count eingerichtet. Mit einem Stresstest habe ich die Alerts ausgelöst und die E-Mail-Benachrichtigungen für die Zustände Firing und Resolved dokumentiert. Danach habe ich einen vorgegebenen Monitoring-Stack mit Compose gestartet, um das manuelle Setup mit einer deklarativen Konfiguration zu vergleichen.
 
-Nach einem Neustart des Labs konnte Grafana die Data Source nicht mehr erreichen, weil sich die öffentliche IP-Adresse geändert hatte. Da Prometheus auf demselben Host lief, habe ich für die Verbindung stattdessen `localhost` verwendet. Ausserdem habe ich mit Trivy einen Vulnerability Scan eines Images durchgeführt und Security-Optionen für Container getestet. [Monitoring-, Troubleshooting- und Security-Labs (KN05)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M169/KN05/README.md).
+Nach einem Neustart des Labs konnte Grafana die Data Source nicht mehr erreichen, weil sich die öffentliche IP-Adresse geändert hatte. Da Prometheus auf demselben Host lief, habe ich für die Verbindung stattdessen `localhost` verwendet. Ausserdem habe ich mit Trivy einen Vulnerability-Scan eines Images durchgeführt und Security-Optionen für Container getestet. [Monitoring-, Troubleshooting- und Security-Labs (KN05)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M169/KN05/README.md).

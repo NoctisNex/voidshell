@@ -33,4 +33,4 @@ I ran a Bash load test against the load balancer and observed CloudWatch alarms 
 
 ## A troubleshooting example
 
-An RDP connection failed after a lab restart. I checked the changed public IP, then traced the remaining failure to filtering on the local Wi-Fi network. Switching to a mobile hotspot restored the connection. That exercise is a useful example of checking the whole connection path before changing the server. [RDP troubleshooting (KN04)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M346/KN04/README.md).
+An RDP connection failed after a lab restart. I checked the changed public IP, then traced the remaining failure to filtering on the local Wi-Fi network. Switching to a mobile hotspot restored the connection. That's why I check the whole connection path when troubleshooting, before I change anything on the server. [RDP troubleshooting (KN04)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M346/KN04/README.md).

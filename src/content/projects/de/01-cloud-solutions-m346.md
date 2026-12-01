@@ -8,13 +8,13 @@ year: "2026"
 status: "Kurs abgeschlossen"
 technologies: ["AWS EC2", "VPC", "S3", "cloud-init", "ALB", "CloudWatch"]
 repository: "https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/tree/main/M346?ref_type=heads"
-outcomes: ["Eine VPC mit Public und Private Subnets in zwei Availability Zones aufgebaut.", "Auto Scaling erfolgreich getestet: unter Last von zwei auf vier Instanzen und danach wieder zurück auf zwei."]
+outcomes: ["Eine VPC mit Public und Private Subnets in zwei Availability Zones aufgebaut.", "Auto Scaling erfolgreich getestet: unter Last von zwei auf vier Instanzen und danach zurück auf zwei."]
 order: 1
 ---
 
 ## Worum es ging
 
-Im Modul 346 an der TBZ habe ich im AWS Learner Lab Infrastruktur aufgebaut und getestet. Angefangen habe ich mit einzelnen Servern. Daraus wurde eine Webserver-Umgebung mit Load Balancing und Auto Scaling in zwei Availability Zones. Konfigurationen, Commands, Testergebnisse und mein Vorgehen beim Troubleshooting habe ich auf GitLab dokumentiert.
+Im Modul 346 an der TBZ habe ich im AWS Learner Lab Infrastruktur aufgebaut und getestet. Angefangen habe ich mit einzelnen Servern. Daraus wurde eine Webserver-Umgebung mit Load Balancing und Auto Scaling in zwei Availability Zones. Konfigurationen, Befehle, Testergebnisse und mein Vorgehen beim Troubleshooting habe ich auf GitLab dokumentiert.
 
 Für ein fiktives Unternehmen mit 50 Mitarbeitenden habe ich ausserdem die Kosten einer On-Premises-Infrastruktur mit AWS- und Azure-Lösungen verglichen. Das war eine Übung zur Kostenplanung, keine Migration für einen Kunden. Die Annahmen für den Vergleich habe ich dokumentiert. [Kostenvergleich (KN01)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M346/KN01/README.md).
 
@@ -30,7 +30,7 @@ Weitere Labs behandelten Static Website Hosting und Object Storage in S3. Ausser
 
 Ich habe Webserver hinter einem Application Load Balancer eingerichtet und eine Auto Scaling Group mit mindestens zwei und höchstens vier Instanzen angebunden. Eine Target Tracking Policy steuerte das Auto Scaling anhand der Anzahl Requests pro Target.
 
-Mit einem Bash-Script habe ich einen Load Test durchgeführt und dabei die CloudWatch Alarms und Scaling-Aktivitäten beobachtet. Unter Last stieg die Anzahl der Instanzen von zwei auf vier. Nach dem Test sank sie wieder auf zwei. Ich habe die ausgelösten Alarms und das Hinzufügen und Entfernen der Instanzen beim Scale-out und Scale-in dokumentiert. [Load Balancing und Auto Scaling (KN06)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M346/KN06/README.md).
+Mit einem Bash-Skript habe ich einen Lasttest durchgeführt und dabei die CloudWatch-Alarme und die Scaling-Aktivitäten beobachtet. Unter Last stieg die Anzahl der Instanzen von zwei auf vier. Nach dem Test sank sie wieder auf zwei. Ich habe die ausgelösten Alarme und das Hinzufügen und Entfernen der Instanzen beim Scale-out und Scale-in dokumentiert. [Load Balancing und Auto Scaling (KN06)](https://gitlab.com/NoctisNex/cloud-native-bootcamp/-/blob/main/M346/KN06/README.md).
 
 ## Troubleshooting einer RDP-Verbindung
 
