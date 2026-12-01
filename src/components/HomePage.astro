@@ -26,9 +26,9 @@ const profiles = site.profiles.filter(profile => profile.url);
     </div>
     <figure class="hero-portrait">
       <img src={localUrl('/assets/images/robin-800.webp')} srcset={`${localUrl('/assets/images/robin-400.webp')} 400w, ${localUrl('/assets/images/robin-800.webp')} 800w, ${localUrl('/assets/images/robin-1200.webp')} 1200w`} sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1100px) 40vw, 432px" width="800" height="800" alt={t.portraitAlt} fetchpriority="high" />
-      <figcaption><span>{t.portraitCaption}</span><span>01</span></figcaption>
+      <figcaption>{t.portraitCaption}</figcaption>
     </figure>
-    <div class="hero-footnote"><span>{t.footnote}</span><span class="meta">{t.collection}</span></div>
+    <p class="hero-footnote meta">{t.collection}</p>
   </section>
 
   <section class="work-section container" id="work" aria-labelledby="work-title">
