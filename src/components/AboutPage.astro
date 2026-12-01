@@ -16,6 +16,10 @@ const t = copy(language);
       <h1>{site.name}</h1>
       <p class="qualification">ICT-Fachmann EFZ</p>
       <p class="introduction">{t.aboutIntroduction}</p>
+      <dl class="facts">
+        <div><dt>{t.availabilityLabel}</dt><dd>{t.availability}</dd></div>
+        <div><dt>{t.languagesLabel}</dt><dd><ul>{t.languages.map(entry => <li>{entry.name} <span>· {entry.level}</span></li>)}</ul></dd></div>
+      </dl>
       <a class="text-link" href={pageUrl('/#contact', language)}>{t.getInTouch} <span aria-hidden="true">↗</span></a>
     </div>
     <img class="portrait" src={localUrl('/assets/images/robin-800.webp')} srcset={`${localUrl('/assets/images/robin-400.webp')} 400w, ${localUrl('/assets/images/robin-800.webp')} 800w`} sizes="(max-width: 700px) 200px, 320px" width="800" height="800" alt={t.aboutPortraitAlt} fetchpriority="high" />
@@ -58,6 +62,11 @@ const t = copy(language);
   h1 { margin-top: 24px; font-size: clamp(3rem, 6vw, 5.5rem); line-height: 1.08; letter-spacing: -.05em; }
   .qualification { margin-top: 14px; font-size: 1.125rem; }
   .introduction { max-width: 550px; margin-top: 24px; color: var(--muted); font-size: 1.125rem; }
+  .facts { display: flex; flex-wrap: wrap; gap: 20px 48px; margin: 28px 0 0; }
+  .facts dt { font-family: var(--mono); font-size: .8125rem; color: var(--muted); }
+  .facts dd { margin: 6px 0 0; font-size: .9375rem; }
+  .facts ul { list-style: none; padding: 0; margin: 0; }
+  .facts li span { color: var(--muted); }
   .about-intro .text-link { margin-top: 20px; }
   .portrait { width: 320px; aspect-ratio: 1; object-fit: cover; }
   .career { padding-bottom: 72px; }

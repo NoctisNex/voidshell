@@ -115,6 +115,8 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); line-height: 1.18; letter-spacing: -.0
 .contact-content h2 { font-size: clamp(3rem, 6vw, 5.5rem); }
 .contact-email { display: inline-block; margin-top: 24px; font-size: clamp(1.25rem, 2.5vw, 2rem); overflow-wrap: anywhere; }
 .contact-empty { margin-top: 20px; color: var(--muted); }
+.contact-cv { margin-top: 16px; color: var(--muted); font-size: .9375rem; }
+.contact-cv a { color: var(--foreground); }
 .social-links { display: flex; flex-wrap: wrap; gap: 12px 28px; list-style: none; padding: 0; margin-top: 28px; }
 .social-links a { display: inline-block; padding-block: 8px; }
 .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); padding-block: 25px 30px; font-size: .8125rem; color: var(--muted); }
@@ -222,6 +224,8 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); line-height: 1.18; letter-spacing: -.0
 
 /* Availability, experience and project summaries. */
 .job-search { max-width: 430px; margin-top: 24px; padding-left: 16px; border-left: 2px solid var(--foreground); font-size: .9375rem; }
+.availability { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin-top: 10px; }
+.availability .meta { color: var(--muted); }
 .hero-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .experience-overview { padding-bottom: var(--section-space); }
 .experience-list { margin: 0; border-top: 1px solid var(--line); }

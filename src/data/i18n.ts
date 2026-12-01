@@ -65,6 +65,26 @@ const translations = {
     "backHome": "Back to voidshell",
     "socialAlt": "voidshell. Robin. Linux, systems and practical IT.",
     "jobSearch": "I'm looking for a junior systems engineer role in the canton of Zurich, ideally focused on Linux and IT infrastructure. I'm also interested in second-level support roles with opportunities to move into systems engineering.",
+    "availabilityLabel": "Availability",
+    "availability": "Immediately, 80 to 100%",
+    "languagesLabel": "Languages",
+    "languages": [
+      {
+        "name": "German",
+        "level": "native"
+      },
+      {
+        "name": "English",
+        "level": "B2, Cambridge First"
+      },
+      {
+        "name": "French",
+        "level": "basic"
+      }
+    ],
+    "cvOnRequest": "My CV is available on request.",
+    "cvRequestLink": "Ask for it by email",
+    "cvRequestSubject": "CV request",
     "experienceLink": "Technical experience",
     "learning": {
       "label": "Current learning",
@@ -246,6 +266,26 @@ const translations = {
     "backHome": "Zurück zu voidshell",
     "socialAlt": "voidshell. Robin. Linux, Systeme und IT für die Praxis.",
     "jobSearch": "Ich suche eine Stelle als Junior System Engineer im Kanton Zürich, idealerweise mit Fokus auf Linux und IT-Infrastruktur. Auch eine Stelle im 2nd-Level-Support mit Entwicklungsmöglichkeiten in Richtung System Engineering interessiert mich.",
+    "availabilityLabel": "Verfügbarkeit",
+    "availability": "Ab sofort, 80 bis 100 %",
+    "languagesLabel": "Sprachen",
+    "languages": [
+      {
+        "name": "Deutsch",
+        "level": "Muttersprache"
+      },
+      {
+        "name": "Englisch",
+        "level": "B2, Cambridge First"
+      },
+      {
+        "name": "Französisch",
+        "level": "Grundkenntnisse"
+      }
+    ],
+    "cvOnRequest": "Meinen Lebenslauf schicke ich dir gerne auf Anfrage.",
+    "cvRequestLink": "Per E-Mail anfragen",
+    "cvRequestSubject": "Anfrage Lebenslauf",
     "experienceLink": "Technische Erfahrung",
     "learning": {
       "label": "Was ich gerade lerne",
