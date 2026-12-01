@@ -76,10 +76,6 @@ const translations = {
       {
         "name": "English",
         "level": "B2, Cambridge First"
-      },
-      {
-        "name": "French",
-        "level": "basic"
       }
     ],
     "cvOnRequest": "My CV is available on request.",
@@ -277,10 +273,6 @@ const translations = {
       {
         "name": "Englisch",
         "level": "B2, Cambridge First"
-      },
-      {
-        "name": "Französisch",
-        "level": "Grundkenntnisse"
       }
     ],
     "cvOnRequest": "Meinen Lebenslauf schicke ich dir gerne auf Anfrage.",
