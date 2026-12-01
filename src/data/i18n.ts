@@ -44,7 +44,7 @@ const translations = {
       "A little more",
       "about me."
     ],
-    "aboutTeaser": "Working in IT drew my interest towards servers, networks and Linux. I like understanding how systems work and figuring out why something goes wrong. While I look for my next role, I'm keeping that curiosity going with daily KodeKloud labs and Engineer tasks.",
+    "aboutTeaser": "Working in IT drew my interest towards servers, networks and Linux. I like understanding how systems work and figuring out why something goes wrong. While I look for my next role, I keep that curiosity going with daily labs and tickets on KodeKloud.",
     "moreAbout": "A little more about me",
     "contactLabel": "03 / contact",
     "contactTitle": "Get in touch.",
@@ -52,7 +52,7 @@ const translations = {
     "aboutTitle": "About Robin Schmid",
     "aboutDescription": "Robin Schmid, ICT-Fachmann EFZ. My IT experience, daily KodeKloud labs and RHCSA preparation, Red Hat coursework and personal Linux desktop with Omarchy.",
     "aboutEyebrow": "About / voidshell",
-    "aboutIntroduction": "I started out wanting to write software. While working in IT support and systems engineering, I realised that servers, networks and Linux particularly interested me. I want to understand how these systems work and interact.",
+    "aboutIntroduction": "I started out wanting to write software. While working in IT support and systems engineering, I realised I was particularly interested in servers, networks and Linux. I want to understand how these systems work and interact.",
     "aboutPortraitAlt": "Portrait of Robin in a black T-shirt against a light wall.",
     "noUpdate": "No update at the moment.",
     "getInTouch": "Get in touch",
@@ -96,15 +96,15 @@ const translations = {
     "learning": {
       "label": "Current learning",
       "title": "Learning by doing.",
-      "motivation": "I've been looking for a job since around late July or early August. I miss working and learning something new along the way. I felt like I wasn't developing my skills anymore, so I wanted to find something that gave me practical work to do while I kept looking for a job.",
-      "approach": "That's how I found KodeKloud and signed up for a subscription. I'm having a lot of fun with the course, especially the labs where I can try things myself. Breaking something and working out how to fix it helps me understand how it works. I've been practising every day.",
+      "motivation": "I've been looking for a job since late July or early August. I miss working and learning something new along the way. I felt like I wasn't developing my skills anymore, so I wanted something that would give me practical work while I keep looking.",
+      "approach": "That's how I found KodeKloud and signed up for a subscription. I'm having a lot of fun with the course, especially the labs, where I can try things out myself. Breaking something and working out how to fix it helps me understand how it works. I now practise every day.",
       "courseLabel": "Current course",
       "courseText": "I'm taking KodeKloud's RHCSA prep course, with labs where I practise Linux administration.",
       "progressLabel": "Course progress",
       "complete": "complete",
       "asOf": "As of",
       "engineerLabel": "Practice tasks and tickets",
-      "engineerText": "I also work through tasks and tickets on KodeKloud Engineer. The platform has a fictional company with its own IT infrastructure, and the tasks are based on problems you might come across at work. Working through those tickets gives me some of the routine I've been missing.",
+      "engineerText": "I also work through tasks and tickets on KodeKloud Engineer. The platform has a fictional company with its own IT infrastructure, and the tasks are based on problems you might come across at work. The tickets give me back some of the routine I've been missing.",
       "engineerContext": "These tickets are part of my training."
     },
     "linux": {
@@ -113,7 +113,7 @@ const translations = {
       "title": "Linux, day to day.",
       "personalLabel": "Personal use",
       "desktopTitle": "At home on Linux.",
-      "desktopText": "I've used Linux as my personal desktop for nearly a year. I recently switched from CachyOS to Omarchy and am enjoying it a lot. I use Hyprland and prefer working with keyboard shortcuts.",
+      "desktopText": "I've been using Linux on my personal desktop for nearly a year. I recently switched from CachyOS to Omarchy and am enjoying it a lot. I use Hyprland and prefer working with keyboard shortcuts.",
       "setupTitle": "Setting up Arch Linux",
       "setupText": "I've installed and set up Arch Linux myself.",
       "distributionsLabel": "Distros I've worked with",
@@ -122,7 +122,7 @@ const translations = {
       "planned": "Planned",
       "courseDescriptions": {
         "rh104": "Practical Linux basics: working with the desktop and shell, managing files and permissions, installing packages, and checking network settings and system resources.",
-        "rh134": "I plan to take this after finishing KodeKloud's RHCSA prep course. It's the next step in my Linux administration learning."
+        "rh134": "I plan to take this after finishing KodeKloud's RHCSA prep course. It's my next step in Linux administration."
       }
     },
     "experienceTitle": "What I work with.",
@@ -252,7 +252,7 @@ const translations = {
       "Etwas mehr",
       "über mich."
     ],
-    "aboutTeaser": "Durch meine Arbeit in der IT ist mein Interesse an Servern, Netzwerken und Linux gewachsen. Ich möchte verstehen, wie Systeme funktionieren und wo es hakt, wenn etwas nicht läuft. Während ich eine neue Stelle suche, bleibe ich mit täglichen KodeKloud-Labs und Engineer-Aufgaben dran.",
+    "aboutTeaser": "Durch meine Arbeit in der IT ist mein Interesse an Servern, Netzwerken und Linux gewachsen. Ich möchte verstehen, wie Systeme funktionieren und wo es hakt, wenn etwas nicht läuft. Während ich eine neue Stelle suche, bleibe ich mit täglichen Labs und Tickets auf KodeKloud dran.",
     "moreAbout": "Mehr über mich",
     "contactLabel": "03 / Kontakt",
     "contactTitle": "Schreib mir.",
@@ -304,7 +304,7 @@ const translations = {
     "learning": {
       "label": "Was ich gerade lerne",
       "title": "Lernen durch Ausprobieren.",
-      "motivation": "Seit etwa Ende Juli oder Anfang August bin ich auf Stellensuche. Ich vermisse die Arbeit und das Gefühl, dabei etwas dazuzulernen. Ich hatte den Eindruck, mich fachlich kaum noch weiterzuentwickeln. Deshalb habe ich nach etwas gesucht, bei dem ich auch ohne Stelle wieder regelmässig an konkreten Aufgaben arbeiten kann.",
+      "motivation": "Seit Ende Juli oder Anfang August bin ich auf Stellensuche. Ich vermisse die Arbeit und das Gefühl, dabei etwas dazuzulernen. Ich hatte den Eindruck, mich fachlich kaum noch weiterzuentwickeln. Deshalb habe ich nach etwas gesucht, bei dem ich auch ohne Stelle wieder regelmässig an konkreten Aufgaben arbeiten kann.",
       "approach": "So bin ich auf KodeKloud gestossen und habe ein Abo abgeschlossen. Der Kurs macht mir viel Spass, besonders die Labs, in denen ich alles selbst ausprobieren kann. Wenn ich dabei etwas kaputtmache und es selbst wieder repariere, verstehe ich besser, wie es funktioniert. Inzwischen übe ich jeden Tag.",
       "courseLabel": "Aktueller Kurs",
       "courseText": "Im RHCSA-Vorbereitungskurs von KodeKloud übe ich die Linux-Administration direkt in den Labs.",
@@ -321,7 +321,7 @@ const translations = {
       "title": "Linux im Alltag.",
       "personalLabel": "Private Nutzung",
       "desktopTitle": "Mein Desktop läuft mit Linux.",
-      "desktopText": "Seit knapp einem Jahr nutze ich Linux auf meinem privaten Desktop. Vor Kurzem bin ich von CachyOS zu Omarchy gewechselt und habe viel Freude daran. Ich nutze Hyprland und arbeite am liebsten mit Keyboard Shortcuts.",
+      "desktopText": "Seit knapp einem Jahr nutze ich Linux auf meinem privaten Desktop. Vor Kurzem bin ich von CachyOS zu Omarchy gewechselt und habe viel Freude daran. Ich nutze Hyprland und arbeite am liebsten mit Keyboard-Shortcuts.",
       "setupTitle": "Arch Linux selbst einrichten",
       "setupText": "Arch Linux habe ich selbst installiert und eingerichtet.",
       "distributionsLabel": "Distros, mit denen ich gearbeitet habe",
@@ -399,7 +399,7 @@ const translations = {
         "company": "Spital Zollikerberg",
         "role": "Lehre als ICT-Fachmann EFZ",
         "dates": "Aug. 2023 bis Aug. 2026",
-        "summary": "1st und 2nd Level Support für Windows, Microsoft 365 und interne Anwendungen; Bearbeitung von Tickets in TOPdesk, remote und vor Ort.",
+        "summary": "1st- und 2nd-Level-Support für Windows, Microsoft 365 und interne Anwendungen; Bearbeitung von Tickets in TOPdesk, remote und vor Ort.",
         "points": [
           "Aufbau und Wartung von Arbeitsplätzen, Thin Clients und Peripherie; Windows-Bereitstellung und Softwarezuweisung über bestehende SCCM-Prozesse.",
           "Bearbeitung von AD-Gruppenmitgliedschaften und Postfachberechtigungen; Kontobearbeitung mit manuell ausgeführten PowerShell-Skripten in Abstimmung mit dem IAM-Team.",

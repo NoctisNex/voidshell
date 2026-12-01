@@ -19,7 +19,7 @@ export const site = {
   // An empty value keeps the section with a neutral "No update" message.
   currentFocus: "After KodeKloud's RHCSA prep course, I plan to take Red Hat System Administration II 10.0.",
   // German version of the same update.
-  currentFocusDe: 'Nach dem RHCSA-Vorbereitungskurs von KodeKloud plane ich Red Hat System Administration II 10.0.',
+  currentFocusDe: 'Nach dem RHCSA-Vorbereitungskurs von KodeKloud plane ich den Kurs Red Hat System Administration II 10.0.',
   navigation: [
     { label: 'work', href: '/#work' },
     { label: 'about', href: '/about/' },
