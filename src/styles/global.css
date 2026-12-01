@@ -182,19 +182,20 @@ h2 { font-size: clamp(2rem, 3.2vw, 3rem); line-height: 1.18; letter-spacing: -.0
   .hero { grid-template-columns: 1fr; padding-top: 44px; }
   .hero-copy h1 { font-size: clamp(3.4rem, 12.8vw, 5.6rem); margin-top: 25px; }
   .hero-introduction { max-width: 410px; margin-top: 24px; font-size: 1.0625rem; }
-  .hero-copy .text-link { margin-top: 18px; }
-  .hero-portrait { margin-top: 36px; padding-top: 0; }
-  .hero-portrait img { aspect-ratio: 1.08; object-position: center 37%; }
+  .hero-links { flex-direction: column; align-items: flex-start; margin-top: 12px; }
+  .hero-copy .text-link { margin-top: 0; }
+  /* Same portrait size as the About page on phones, so the work section comes sooner. */
+  .hero-portrait { width: 200px; margin-top: 32px; padding-top: 0; }
+  .hero-portrait img { aspect-ratio: 1; object-position: center 37%; }
   .hero-footnote { margin-top: 32px; padding-block: 20px; font-size: .75rem; }
   .section-heading, .about-grid, .contact-section, .project-body { grid-template-columns: 1fr; gap: 24px; }
   .section-heading { margin-bottom: 32px; }
   .section-heading .eyebrow, .about-grid .eyebrow, .contact-section > .eyebrow { padding-top: 0; }
-  .project-row > a { grid-template-columns: 26px 1fr 20px; gap: 12px; padding-block: 28px 32px; }
+  .project-row > a { grid-template-columns: 26px 1fr auto; gap: 12px; padding-block: 28px 32px; }
   .project-label { font-size: .75rem; gap: 6px 12px; }
   .project-label span + span { padding-left: 12px; }
   .project-copy h3 { font-size: 1.5rem; }
-  .project-end { flex-direction: column; align-items: flex-end; }
-  .project-end .meta { writing-mode: vertical-rl; }
+  .project-end { flex-direction: column; align-items: flex-end; justify-content: flex-start; gap: 4px; }
   .project-arrow { font-size: 1.3rem; }
   .about-grid p:not(.eyebrow) { font-size: 1rem; }
   .site-footer { gap: 12px; font-size: .75rem; }
