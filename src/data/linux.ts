@@ -11,8 +11,8 @@ export const linuxDistributions = [
 
 // A dated snapshot, updated manually as the course progresses.
 export const kodeKloud = {
-  progress: 28,
-  updatedAt: '2026-11-03',
+  progress: 51,
+  updatedAt: '2026-12-01',
   courseTitle: 'Prep Course - Red Hat Certified System Administrator (RHCSA)',
   courseUrl: 'https://kodekloud.com/courses/red-hat-certified-system-administrator-rhcsa',
   engineerUrl: 'https://engineer.kodekloud.com/',
