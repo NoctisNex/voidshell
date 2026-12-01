@@ -53,8 +53,8 @@ img { display: block; max-width: 100%; height: auto; }
 .container { width: min(calc(100% - var(--gutter) * 2), var(--width)); margin-inline: auto; }
 .eyebrow, .meta { font-family: var(--mono); font-size: .8125rem; line-height: 1.5; font-weight: 400; }
 .eyebrow { letter-spacing: .02em; }
-.text-link { display: inline-flex; gap: 28px; align-items: center; min-height: 44px; font-size: .9375rem; text-decoration-thickness: 1px; }
-.text-link span { font-size: 1.2rem; }
+/* Arrows: ↗ leaves the site, → opens another page here, ↓ moves down this page, ← goes back. */
+.text-link { display: inline-block; padding-block: 10px; font-size: .9375rem; text-decoration-thickness: 1px; }
 .skip-link { position: fixed; top: 12px; left: 12px; padding: 10px 18px; background: var(--foreground); color: var(--background); z-index: 10; transform: translateY(-160%); }
 .skip-link:focus { transform: translateY(0); }
 
