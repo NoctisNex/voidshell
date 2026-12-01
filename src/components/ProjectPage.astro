@@ -14,7 +14,7 @@ const hasTranslation = otherProjects.some(other => (other.data.slug || other.id)
 const { data } = project;
 const { Content, headings } = await render(project);
 ---
-<Layout language={language} hasTranslation={hasTranslation} title={data.title} description={data.description} noindex={data.example}>
+<Layout language={language} hasTranslation={hasTranslation} title={data.title} description={data.description} noindex={data.example} ogType="article">
   <article class="container">
     <header class="page-heading project-heading">
       <a class="back-link" href={pageUrl('/#work', language)}>← {t.allWork}</a>

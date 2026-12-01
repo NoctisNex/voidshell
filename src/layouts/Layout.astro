@@ -5,8 +5,8 @@ import Footer from '../components/Footer.astro';
 import { site, localUrl, absoluteUrl } from '../data/site';
 import '../styles/global.css';
 import { copy, pageUrl, englishPath, type Language } from '../data/i18n';
-interface Props { title?: string; description?: string; noindex?: boolean; language?: Language; hasTranslation?: boolean }
-const { language = 'en', hasTranslation = true, noindex = false } = Astro.props;
+interface Props { title?: string; description?: string; noindex?: boolean; language?: Language; hasTranslation?: boolean; ogType?: 'website' | 'article'; person?: boolean }
+const { language = 'en', hasTranslation = true, noindex = false, ogType = 'website', person = false } = Astro.props;
 const t = copy(language);
 const { title = t.title, description = t.description } = Astro.props;
 const path = englishPath(Astro.url.pathname);
@@ -14,6 +14,16 @@ const alternateUrl = (locale: Language) => Astro.site ? new URL(pageUrl(path, lo
 const fullTitle = `${title} | ${site.brand}`;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const socialImage = absoluteUrl('/assets/images/social.png');
+// Structured data lets search engines connect Robin's name with his profiles. Values come from site.js.
+const personData = person && site.url ? JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: site.name,
+  url: absoluteUrl('/'),
+  image: absoluteUrl('/assets/images/robin-800.webp'),
+  jobTitle: 'ICT-Fachmann EFZ',
+  sameAs: site.profiles.filter(profile => profile.url).map(profile => profile.url),
+}).replace(/</g, '\\u003c') : undefined;
 ---
 <!doctype html>
 <html lang={language === 'de' ? 'de-CH' : 'en'}>
@@ -34,7 +44,7 @@ const socialImage = absoluteUrl('/assets/images/social.png');
       <link rel="alternate" hreflang="x-default" href={alternateUrl('en')} />
     </>}
     <meta property="og:locale" content={language === 'de' ? 'de_CH' : 'en_US'} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={site.brand} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -49,6 +59,7 @@ const socialImage = absoluteUrl('/assets/images/social.png');
     <link rel="icon" href={localUrl('/assets/brand/symbol-micro-white.svg')} type="image/svg+xml" media="(prefers-color-scheme: dark)" />
     <link rel="apple-touch-icon" href={localUrl('/assets/brand/app/voidshell-app-180x180.png')} />
     <link rel="manifest" href={localUrl('/assets/brand/app/site.webmanifest')} />
+    {personData && <script type="application/ld+json" set:html={personData} />}
   </head>
   <body id="top">
     <a class="skip-link" href="#main">{t.skip}</a>

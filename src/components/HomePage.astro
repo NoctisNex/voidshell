@@ -10,7 +10,7 @@ import { getProjects } from '../data/projects';
 const projects = await getProjects(language);
 const profiles = site.profiles.filter(profile => profile.url);
 ---
-<Layout language={language}>
+<Layout language={language} person>
   <section class="hero container" aria-labelledby="intro-title">
     <div class="hero-copy">
       <p class="eyebrow">Robin / ICT-Fachmann EFZ</p>

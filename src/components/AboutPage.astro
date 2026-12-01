@@ -9,7 +9,7 @@ interface Props { language?: Language }
 const { language = 'en' } = Astro.props;
 const t = copy(language);
 ---
-<Layout language={language} title={t.aboutTitle} description={t.aboutDescription}>
+<Layout language={language} title={t.aboutTitle} description={t.aboutDescription} person>
   <div class="about-intro container">
     <div>
       <p class="eyebrow">{t.aboutEyebrow}</p>
