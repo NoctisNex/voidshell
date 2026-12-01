@@ -1,4 +1,13 @@
 /* The entire visual system lives here. Sections follow the page order. */
+/* Inter, self-hosted: Latin subset, variable weight 400 to 600 (SIL OFL, see Inter-OFL.txt).
+   Characters outside the subset, such as the → and ↗ arrows, fall back to the system font. */
+@font-face {
+  font-family: Inter;
+  src: url('/assets/fonts/inter-latin.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   color-scheme: light dark;
   --light-logo: block;

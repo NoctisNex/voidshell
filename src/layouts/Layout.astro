@@ -59,6 +59,7 @@ const personData = person && site.url ? JSON.stringify({
     <link rel="icon" href={localUrl('/assets/brand/symbol-micro-white.svg')} type="image/svg+xml" media="(prefers-color-scheme: dark)" />
     <link rel="apple-touch-icon" href={localUrl('/assets/brand/app/voidshell-app-180x180.png')} />
     <link rel="manifest" href={localUrl('/assets/brand/app/site.webmanifest')} />
+    <link rel="preload" href={localUrl('/assets/fonts/inter-latin.woff2')} as="font" type="font/woff2" crossorigin />
     {personData && <script type="application/ld+json" set:html={personData} />}
   </head>
   <body id="top">
