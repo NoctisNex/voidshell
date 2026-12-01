@@ -1,0 +1,21 @@
+default_install_hook_types: [pre-commit, commit-msg]
+repos:
+  - repo: https://github.com/compilerla/conventional-pre-commit
+    rev: v4.5.0
+    hooks:
+      - id: conventional-pre-commit
+        stages: [commit-msg]
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks-system
+        # Upstream's gitleaks-system hook omits this, so pre-commit appends
+        # staged file names and gitleaks fails with "accepts at most 1 arg(s)".
+        pass_filenames: false
+  - repo: local
+    hooks:
+      - id: no-attribution-trailers
+        name: No co-author or Claude attribution trailers
+        language: pygrep
+        entry: '(?i)^(co-authored-by|claude-session):|generated with \[?claude'
+        stages: [commit-msg]
