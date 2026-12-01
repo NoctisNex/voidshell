@@ -27,8 +27,8 @@ export const site = {
   ],
   // Example projects remain visibly labelled. Turn this off to hide them all.
   showExamples: false,
-  // Private previews and unconfigured domains stay out of search indexes.
-  allowIndexing: false,
+  // Set to false for private previews. Unconfigured domains are never indexed.
+  allowIndexing: true,
 };
 
 // Internal URLs share the same prefix, including assets and Markdown images.
