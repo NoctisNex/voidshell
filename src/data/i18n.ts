@@ -255,7 +255,7 @@ const translations = {
     "aboutTeaser": "Durch meine Arbeit in der IT ist mein Interesse an Servern, Netzwerken und Linux gewachsen. Ich möchte verstehen, wie Systeme funktionieren und wo es hakt, wenn etwas nicht läuft. Während ich eine neue Stelle suche, bleibe ich mit täglichen Labs und Tickets auf KodeKloud dran.",
     "moreAbout": "Mehr über mich",
     "contactLabel": "03 / Kontakt",
-    "contactTitle": "Schreib mir.",
+    "contactTitle": "Schreiben Sie mir.",
     "emptyContact": "Kontaktdaten folgen.",
     "aboutTitle": "Über Robin Schmid",
     "aboutDescription": "Robin Schmid, ICT-Fachmann EFZ. Meine IT-Erfahrung, tägliche KodeKloud-Labs und RHCSA-Vorbereitung, Red-Hat-Kurse und mein privater Linux-Desktop mit Omarchy.",
@@ -297,7 +297,7 @@ const translations = {
       }
     ],
     "gradesScale": "Notenskala 1 bis 6, wobei 6 die Bestnote ist.",
-    "cvOnRequest": "Meinen Lebenslauf schicke ich dir gerne auf Anfrage.",
+    "cvOnRequest": "Meinen Lebenslauf sende ich Ihnen gerne auf Anfrage.",
     "cvRequestLink": "Per E-Mail anfragen",
     "cvRequestSubject": "Anfrage Lebenslauf",
     "experienceLink": "Technische Erfahrung",
